@@ -27,8 +27,9 @@ body {
 .imagen-portada {
   width: min(80%, 700px);
   max-height: 280px;
+  margin-left: auto;
+  margin-right: auto;
   margin-bottom: -3rem;
-  object-fit: cover;
 }
 
 .imagen-portada .carousel-item img {
@@ -77,6 +78,19 @@ body {
   background: #fff;
 }
 
+.theme-toggle {
+  width: 40px;
+  height: 40px;
+  justify-content: center;
+  padding: 0;
+}
+
+.theme-icon-active,
+.theme-menu-icon {
+  width: 16px;
+  height: 16px;
+}
+
 @media (max-width: 767.98px) {
   .imagen-portada {
     width: 100%;
@@ -87,5 +101,4 @@ body {
     height: 220px;
   }
 }
-
 
