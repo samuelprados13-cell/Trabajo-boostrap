@@ -4,71 +4,75 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AeroPark | Parking en el aeropuerto</title>
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
   <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-  <nav class="site-navigation" aria-label="Navegación principal">
-    <div class="nav-container">
-      <a class="brand" href="index.html">AEROPARK</a>
-      <details class="nav-disclosure">
-        <summary class="nav-toggle"><span class="menu-icon" aria-hidden="true"></span><span class="visually-hidden">Abrir menú</span></summary>
-        <div class="nav-panel">
-          <ul class="nav-links">
-            <li><a class="nav-link is-active" aria-current="page" href="index.html">Inicio</a></li>
-            <li><a class="nav-link" href="#tarifas">Tarifas</a></li>
-            <li><a class="nav-link" href="reserva.html">Reservar</a></li>
-          </ul>
-          <form class="search-form" role="search">
-            <input class="search-input" type="search" placeholder="Aeropuerto" aria-label="Buscar aeropuerto">
-            <button class="button button-outline-info" type="button">Buscar</button>
-          </form>
-        </div>
-      </details>
+  <!-- Estructura adaptada del ejemplo navbar-static de Bootstrap. -->
+  <nav class="navbar navbar-expand-md bg-dark mb-4 barra" data-bs-theme="dark">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="index.html">AEROPARK</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+        <ul class="navbar-nav me-auto mb-2 mb-md-0">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tarifas">Tarifas</a></li>
+          <li class="nav-item"><a class="nav-link" href="reserva.html">Reservar</a></li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Aeropuerto" aria-label="Buscar aeropuerto">
+          <button class="btn btn-outline-info" type="button">Buscar</button>
+        </form>
+      </div>
     </div>
   </nav>
 
   <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">Parking de aeropuerto · Madrid</p>
-        <h1>Viaja tranquilo.<br>Tu coche también.</h1>
-        <p class="hero-description">Deja tu coche en un lugar seguro mientras disfrutas de tu viaje.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="reserva.html">Ver reserva</a>
-          <a class="button button-outline-primary" href="#tarifas">Ver tarifas</a>
+    <!-- Distribución de portada y paneles adaptada del ejemplo product de Bootstrap. -->
+    <div class="position-relative overflow-hidden p-3 p-md-5 m-md-3 text-center bg-body-tertiary product-hero">
+      <div class="col-md-6 p-lg-5 mx-auto my-5">
+        <p class="text-uppercase fw-bold texto-claro">Parking de aeropuerto · Madrid</p>
+        <h1 class="display-3 fw-bold">Viaja tranquilo.<br>Tu coche también.</h1>
+        <p class="lead text-secondary">Deja tu coche en un lugar seguro mientras disfrutas de tu viaje.</p>
+        <div class="d-flex gap-3 justify-content-center lead fw-normal">
+          <a class="btn btn-primary" href="reserva.html">Ver reserva</a>
+          <a class="btn btn-outline-primary" href="#tarifas">Ver tarifas</a>
         </div>
       </div>
-      <img class="hero-image" src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Avión preparado para despegar">
-    </section>
+      <img class="img-fluid rounded imagen-portada" src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1000&q=80" alt="Avión preparado para despegar">
+    </div>
 
-    <section class="rates" id="tarifas" aria-label="Tarifas de parking">
-      <h2>Elige tu parking</h2>
-      <div class="parking-options">
-        <article class="parking-card parking-card-dark">
-          <div class="parking-card-copy">
-            <h3>Parking exterior</h3>
-            <p>Una plaza cómoda y vigilada al aire libre.</p>
-            <p class="price">11 € <span>/ día</span></p>
-            <a class="button button-info" href="reserva.html">Elegir exterior</a>
+    <section id="tarifas" aria-label="Tarifas de parking">
+      <h2 class="text-center mt-5">Elige tu parking</h2>
+      <div class="d-md-flex flex-md-equal w-100 my-md-3 ps-md-3">
+        <div class="text-bg-dark me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden price-panel">
+          <div class="my-3 py-3">
+            <h2 class="display-5">Parking exterior</h2>
+            <p class="lead">Una plaza cómoda y vigilada al aire libre.</p>
+            <p class="precio">11 € <span class="fs-6">/ día</span></p>
+            <a class="btn btn-info" href="reserva.html">Elegir exterior</a>
           </div>
-          <div class="parking-illustration exterior-illustration" role="img" aria-label="Coche aparcado al aire libre"></div>
-        </article>
-        <article class="parking-card parking-card-light">
-          <div class="parking-card-copy">
-            <h3>Parking cubierto</h3>
-            <p>Protege tu coche del sol y de la lluvia.</p>
-            <p class="price">16 € <span>/ día</span></p>
-            <a class="button button-primary" href="reserva.html">Elegir cubierto</a>
+          <div class="bg-body-tertiary shadow-sm mx-auto panel-illustration panel-exterior" role="img" aria-label="Coche aparcado al aire libre"></div>
+        </div>
+        <div class="bg-body-tertiary me-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden price-panel">
+          <div class="my-3 py-3">
+            <h2 class="display-5">Parking cubierto</h2>
+            <p class="lead">Protege tu coche del sol y de la lluvia.</p>
+            <p class="precio">16 € <span class="fs-6 text-secondary">/ día</span></p>
+            <a class="btn btn-primary" href="reserva.html">Elegir cubierto</a>
           </div>
-          <div class="parking-illustration covered-illustration" role="img" aria-label="Coche en aparcamiento cubierto"></div>
-        </article>
+          <div class="bg-dark shadow-sm mx-auto panel-illustration panel-cubierto" role="img" aria-label="Coche en aparcamiento cubierto"></div>
+        </div>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <p>AeroPark · Proyecto de diseño web</p>
+  <footer class="pie text-center py-3">
+    <p class="mb-0">AeroPark · Proyecto de diseño web</p>
   </footer>
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
+
 
