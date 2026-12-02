@@ -4,106 +4,96 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Reserva | AeroPark</title>
-  <link rel="stylesheet" href="../bootstrap-5.3.9-examples/assets/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-  <!-- Navegación basada en el ejemplo navbar-static de Bootstrap. -->
-  <nav class="navbar navbar-expand-md bg-dark barra" data-bs-theme="dark">
-    <div class="container-fluid">
-      <a class="navbar-brand fw-bold" href="index.html">AEROPARK</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Abrir menú">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarCollapse">
-        <ul class="navbar-nav me-auto mb-2 mb-md-0">
-          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
-          <li class="nav-item"><a class="nav-link active" aria-current="page" href="reserva.html">Reserva</a></li>
-        </ul>
-      </div>
+  <nav class="site-navigation" aria-label="Navegación principal">
+    <div class="nav-container">
+      <a class="brand" href="index.html">AEROPARK</a>
+      <details class="nav-disclosure">
+        <summary class="nav-toggle"><span class="menu-icon" aria-hidden="true"></span><span class="visually-hidden">Abrir menú</span></summary>
+        <div class="nav-panel">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="index.html">Inicio</a></li>
+            <li><a class="nav-link is-active" aria-current="page" href="reserva.html">Reserva</a></li>
+          </ul>
+        </div>
+      </details>
     </div>
   </nav>
 
-  <div class="container">
-    <main>
-      <!-- Formulario y resumen adaptados del ejemplo checkout de Bootstrap. -->
-      <div class="py-5 text-center">
-        <h1 class="h2">Datos de la reserva</h1>
-        <p class="lead">Datos del pasajero, el vuelo y el avión.</p>
-      </div>
-      <div class="row g-5">
-        <aside class="col-md-5 col-lg-4 order-md-last">
-          <h2 class="h4 d-flex justify-content-between align-items-center mb-3">
-            <span class="text-primary">Resumen</span>
-            <span class="badge bg-primary rounded-pill">1</span>
-          </h2>
-          <ul class="list-group mb-3">
-            <li class="list-group-item d-flex justify-content-between lh-sm">
-              <div><h3 class="h6 my-0">Parking exterior</h3><small class="text-body-secondary">2 días</small></div>
-              <span class="text-body-secondary">22 €</span>
-            </li>
-            <li class="list-group-item d-flex justify-content-between lh-sm">
-              <div><h3 class="h6 my-0">Traslado</h3><small class="text-body-secondary">Ida y vuelta</small></div>
-              <span class="text-body-secondary">Incluido</span>
-            </li>
-            <li class="list-group-item d-flex justify-content-between">
-              <span>Total estimado</span><strong>22 €</strong>
-            </li>
-          </ul>
-        </aside>
+  <main class="reservation-container">
+    <header class="reservation-intro">
+      <h1>Datos de la reserva</h1>
+      <p>Datos del pasajero, el vuelo y el avión.</p>
+    </header>
 
-        <section class="col-md-7 col-lg-8">
-          <h2 class="h4 mb-3">Formulario</h2>
-          <form class="checkout-form">
-            <div class="row g-3">
-              <div class="col-sm-6">
-                <label for="nombre" class="form-label">Nombre y apellidos</label>
-                <input type="text" class="form-control" id="nombre" placeholder="Nombre completo">
-              </div>
-              <div class="col-sm-6">
-                <label for="correo" class="form-label">Correo electrónico</label>
-                <input type="email" class="form-control" id="correo" placeholder="nombre@correo.com">
-              </div>
-              <div class="col-12">
-                <label for="telefono" class="form-label">Teléfono</label>
-                <input type="tel" class="form-control" id="telefono" placeholder="600 000 000">
-              </div>
-              <div class="col-sm-6">
-                <label for="entrada" class="form-label">Fecha de entrada</label>
-                <input type="date" class="form-control" id="entrada">
-              </div>
-              <div class="col-sm-6">
-                <label for="salida" class="form-label">Fecha de salida</label>
-                <input type="date" class="form-control" id="salida">
-              </div>
-              <div class="col-12">
-                <label for="vuelo" class="form-label">Número de vuelo y compañía</label>
-                <input type="text" class="form-control" id="vuelo" placeholder="Ej. IB 3170 · Iberia">
-              </div>
-              <div class="col-sm-6">
-                <label for="origen" class="form-label">Origen</label>
-                <input type="text" class="form-control" id="origen" placeholder="Ciudad de origen">
-              </div>
-              <div class="col-sm-6">
-                <label for="destino" class="form-label">Destino</label>
-                <input type="text" class="form-control" id="destino" placeholder="Ciudad de destino">
-              </div>
-              <div class="col-sm-6">
-                <label for="avion" class="form-label">Modelo del avión</label>
-                <input type="text" class="form-control" id="avion" placeholder="Ej. Airbus A320">
-              </div>
+    <div class="reservation-layout">
+      <section class="reservation-form-panel" aria-labelledby="form-title">
+        <h2 id="form-title">Formulario</h2>
+        <form class="checkout-form">
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="nombre">Nombre y apellidos</label>
+              <input type="text" id="nombre" placeholder="Nombre completo">
             </div>
-            <button class="w-100 btn btn-primary btn-lg mt-4" type="button">Enviar reserva</button>
-          </form>
-        </section>
-      </div>
-    </main>
-  </div>
+            <div class="form-field">
+              <label for="correo">Correo electrónico</label>
+              <input type="email" id="correo" placeholder="nombre@correo.com">
+            </div>
+            <div class="form-field full-width">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" placeholder="600 000 000">
+            </div>
+            <div class="form-field">
+              <label for="entrada">Fecha de entrada</label>
+              <input type="date" id="entrada">
+            </div>
+            <div class="form-field">
+              <label for="salida">Fecha de salida</label>
+              <input type="date" id="salida">
+            </div>
+            <div class="form-field full-width">
+              <label for="vuelo">Número de vuelo y compañía</label>
+              <input type="text" id="vuelo" placeholder="Ej. IB 3170 · Iberia">
+            </div>
+            <div class="form-field">
+              <label for="origen">Origen</label>
+              <input type="text" id="origen" placeholder="Ciudad de origen">
+            </div>
+            <div class="form-field">
+              <label for="destino">Destino</label>
+              <input type="text" id="destino" placeholder="Ciudad de destino">
+            </div>
+            <div class="form-field">
+              <label for="avion">Modelo del avión</label>
+              <input type="text" id="avion" placeholder="Ej. Airbus A320">
+            </div>
+          </div>
+          <button class="button button-primary submit-button" type="button">Enviar reserva</button>
+        </form>
+      </section>
 
-  <footer class="pie text-center py-3">
-    <p class="mb-0">AeroPark · Proyecto de diseño web</p>
+      <aside class="reservation-summary" aria-labelledby="summary-title">
+        <h2 id="summary-title"><span>Resumen</span><span class="summary-count">1</span></h2>
+        <ul class="summary-list">
+          <li>
+            <div><h3>Parking exterior</h3><small>2 días</small></div>
+            <span>22 €</span>
+          </li>
+          <li>
+            <div><h3>Traslado</h3><small>Ida y vuelta</small></div>
+            <span>Incluido</span>
+          </li>
+          <li class="summary-total"><span>Total estimado</span><strong>22 €</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>AeroPark · Proyecto de diseño web</p>
   </footer>
-  <script src="../bootstrap-5.3.9-examples/assets/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
 
