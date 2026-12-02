@@ -1,0 +1,80 @@
+body {
+  color: #183044;
+  background-color: #f5f8fb;
+}
+
+.barra {
+  margin-bottom: 0 !important;
+}
+
+.pie {
+  color: white;
+  background-color: #183044;
+  margin-top: 3rem;
+}
+
+.product-hero {
+  margin-top: 0 !important;
+  background-color: #eaf3f7 !important;
+}
+
+.texto-claro {
+  color: #176f78;
+  font-size: .85rem;
+  letter-spacing: .08em;
+}
+
+.imagen-portada {
+  width: min(80%, 700px);
+  max-height: 280px;
+  margin-bottom: -3rem;
+  object-fit: cover;
+}
+
+.price-panel {
+  flex: 1;
+  margin-bottom: 1rem;
+  border-radius: 1rem 1rem 0 0;
+}
+
+.panel-illustration {
+  width: 80%;
+  height: 180px;
+  border-radius: 1rem 1rem 0 0;
+}
+
+.panel-exterior {
+  background: #dce8ed url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80") center / cover;
+}
+
+.panel-cubierto {
+  background: #dce8ed url("https://images.unsplash.com/photo-1590674899484-d5640e854abe?auto=format&fit=crop&w=900&q=80") center / cover;
+}
+
+.precio {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.price-panel.text-bg-dark .precio {
+  color: #7de0d0;
+}
+
+.price-panel:not(.text-bg-dark) .precio {
+  color: #1769e0;
+}
+
+.checkout-form {
+  padding: 1.5rem;
+  border: 1px solid #dee2e6;
+  border-radius: .5rem;
+  background: #fff;
+}
+
+@media (max-width: 767.98px) {
+  .imagen-portada {
+    width: 100%;
+    margin-bottom: -1rem;
+  }
+}
+
