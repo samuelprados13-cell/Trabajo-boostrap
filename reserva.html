@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="es">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,12 +8,14 @@
   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
   <link rel="stylesheet" href="estilos.css">
 </head>
+
 <body>
   <!-- Navegación basada en el ejemplo navbar-static de Bootstrap. -->
   <nav class="navbar navbar-expand-md bg-dark barra" data-bs-theme="dark">
     <div class="container-fluid">
       <a class="navbar-brand fw-bold" href="index.html">AEROPARK</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Abrir menú">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+        aria-controls="navbarCollapse" aria-expanded="false" aria-label="Abrir menú">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -39,17 +42,62 @@
           </h2>
           <ul class="list-group mb-3">
             <li class="list-group-item d-flex justify-content-between lh-sm">
-              <div><h3 class="h6 my-0">Parking exterior</h3><small class="text-body-secondary">2 días</small></div>
+              <div>
+                <h3 class="h6 my-0">Parking exterior</h3><small class="text-body-secondary">2 días</small>
+              </div>
               <span class="text-body-secondary">22 €</span>
             </li>
             <li class="list-group-item d-flex justify-content-between lh-sm">
-              <div><h3 class="h6 my-0">Traslado</h3><small class="text-body-secondary">Ida y vuelta</small></div>
+              <div>
+                <h3 class="h6 my-0">Traslado</h3><small class="text-body-secondary">Ida y vuelta</small>
+              </div>
               <span class="text-body-secondary">Incluido</span>
             </li>
             <li class="list-group-item d-flex justify-content-between">
               <span>Total estimado</span><strong>22 €</strong>
             </li>
           </ul>
+
+          <!-- Gráfica estática adaptada de dashboard/dashboard.js de Bootstrap. -->
+          <section class="card mt-4" aria-labelledby="titulo-ventas">
+            <div class="card-body p-3">
+              <h3 class="h5 text-primary mb-1" id="titulo-ventas">Ventas semanales</h3>
+              <p class="small text-body-secondary mb-3">Datos de ejemplo · ingresos en €</p>
+              <svg class="img-fluid w-100" viewBox="0 0 360 238" role="img" aria-labelledby="ventas-titulo ventas-descripcion">
+                <title id="ventas-titulo">Gráfica de ventas semanales</title>
+                <desc id="ventas-descripcion">Datos del ejemplo dashboard de Bootstrap: domingo 15.339 €, lunes 21.345 €, martes 18.483 €, miércoles 24.003 €, jueves 23.489 €, viernes 24.092 € y sábado 12.034 €.</desc>
+                <g stroke="#dee2e6" stroke-width="1" font-family="system-ui, sans-serif" font-size="12">
+                  <line x1="48" y1="196.0" x2="336" y2="196.0"/>
+                  <text x="40" y="200.0" text-anchor="end" stroke="none" fill="#6c757d">10 mil</text>
+                  <line x1="48" y1="139.0" x2="336" y2="139.0"/>
+                  <text x="40" y="143.0" text-anchor="end" stroke="none" fill="#6c757d">15 mil</text>
+                  <line x1="48" y1="82.0" x2="336" y2="82.0"/>
+                  <text x="40" y="86.0" text-anchor="end" stroke="none" fill="#6c757d">20 mil</text>
+                  <line x1="48" y1="25.0" x2="336" y2="25.0"/>
+                  <text x="40" y="29.0" text-anchor="end" stroke="none" fill="#6c757d">25 mil</text>
+                </g>
+                <polyline points="48.0,135.1 96.0,66.7 144.0,99.3 192.0,36.4 240.0,42.2 288.0,35.4 336.0,172.8" fill="none" stroke="#007bff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+                <g fill="#007bff">
+                  <circle cx="48" cy="135.1" r="3.5"/>
+                  <circle cx="96" cy="66.7" r="3.5"/>
+                  <circle cx="144" cy="99.3" r="3.5"/>
+                  <circle cx="192" cy="36.4" r="3.5"/>
+                  <circle cx="240" cy="42.2" r="3.5"/>
+                  <circle cx="288" cy="35.4" r="3.5"/>
+                  <circle cx="336" cy="172.8" r="3.5"/>
+                </g>
+                <g fill="#6c757d" font-family="system-ui, sans-serif" font-size="12" text-anchor="middle">
+                  <text x="48" y="220">Dom</text>
+                  <text x="96" y="220">Lun</text>
+                  <text x="144" y="220">Mar</text>
+                  <text x="192" y="220">Mié</text>
+                  <text x="240" y="220">Jue</text>
+                  <text x="288" y="220">Vie</text>
+                  <text x="336" y="220">Sáb</text>
+                </g>
+              </svg>
+            </div>
+          </section>
         </aside>
 
         <section class="col-md-7 col-lg-8">
@@ -97,14 +145,50 @@
           </form>
         </section>
       </div>
+      
+      <!-- Tres columnas con iconos adaptadas del ejemplo features de Bootstrap. -->
+      <section class="ventajas-reserva py-5" aria-labelledby="titulo-ventajas">
+        <h2 class="pb-2 border-bottom" id="titulo-ventajas">¿Por qué elegir AeroPark?</h2>
+        <div class="row g-4 pt-4 row-cols-1 row-cols-lg-3">
+          <article class="feature col">
+            <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient mb-3">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M12 3 20 6v6c0 4-4.5 7.5-8 9-3.5-1.5-8-5-8-9V6Z"/>
+                <path d="m8 12 3 3 5-6"/>
+              </svg>
+            </div>
+            <h3 class="fs-4">Parking vigilado</h3>
+            <p class="text-secondary mb-0">Deja tu vehículo en un espacio vigilado y disfruta del viaje con tranquilidad.</p>
+          </article>
+          <article class="feature col">
+            <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient mb-3">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <rect x="4" y="3" width="16" height="16" rx="3"/>
+                <rect x="7" y="6" width="10" height="6" rx="1"/>
+                <path d="M7 19v2m10-2v2M8 16h1m6 0h1"/>
+              </svg>
+            </div>
+            <h3 class="fs-4">Traslado incluido</h3>
+            <p class="text-secondary mb-0">El traslado de ida y vuelta al aeropuerto está incluido en tu reserva.</p>
+          </article>
+          <article class="feature col">
+            <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-gradient mb-3">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="m3 11 9-8 9 8M5 10v11h14V10M8 21v-9h8v9M8 15h8M8 18h8"/>
+              </svg>
+            </div>
+            <h3 class="fs-4">Exterior o cubierto</h3>
+            <p class="text-secondary mb-0">Elige una plaza al aire libre o protege tu coche del sol y de la lluvia en el parking cubierto.</p>
+          </article>
+        </div>
+      </section>
     </main>
   </div>
 
   <footer class="pie text-center py-3">
     <p class="mb-0">AeroPark · Proyecto de diseño web</p>
   </footer>
-  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="../bootstrap-5.3.9-examples/assets/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
-
-
