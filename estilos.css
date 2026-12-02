@@ -1,16 +1,7 @@
-:root {
-  color-scheme: light;
+body {
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  color: #183044;
-  background: #f5f8fb;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
-  --navy: #183044;
-  --dark: #212529;
-  --blue: #0d6efd;
-  --teal: #0dcaf0;
-  --muted: #6c757d;
-  --line: #dee2e6;
 }
 
 *,
@@ -65,7 +56,7 @@ a {
 
 /* Navegación */
 .site-navigation {
-  background: var(--dark);
+  background: #212529;
   color: #fff;
 }
 
@@ -173,8 +164,8 @@ a {
 }
 
 .button-primary {
-  border-color: var(--blue);
-  background: var(--blue);
+  border-color: #0d6efd;
+  background: #0d6efd;
   color: #fff;
 }
 
@@ -184,19 +175,19 @@ a {
 }
 
 .button-outline-primary {
-  border-color: var(--blue);
+  border-color: #0d6efd;
   background: transparent;
-  color: var(--blue);
+  color: #0d6efd;
 }
 
 .button-outline-primary:hover {
-  background: var(--blue);
+  background: #0d6efd;
   color: #fff;
 }
 
 .button-info {
-  border-color: var(--teal);
-  background: var(--teal);
+  border-color: #0dcaf0;
+  background: #0dcaf0;
   color: #000;
 }
 
@@ -251,7 +242,7 @@ a {
 
 .hero-description {
   margin-bottom: 1.5rem;
-  color: var(--muted);
+  color: #6c757d;
   font-size: 1.25rem;
   font-weight: 300;
 }
@@ -381,7 +372,7 @@ a {
 
 .reservation-intro p {
   margin-bottom: 0;
-  color: var(--muted);
+  color: #6c757d;
   font-size: 1.25rem;
   font-weight: 300;
 }
@@ -412,7 +403,7 @@ a {
 
 .checkout-form {
   padding: 1.5rem;
-  border: 1px solid var(--line);
+  border: 1px solid #dee2e6;
   border-radius: .5rem;
   background: #fff;
 }
@@ -453,7 +444,7 @@ a {
 }
 
 .reservation-summary > h2 > span:first-child {
-  color: var(--blue);
+  color: #0d6efd;
 }
 
 .summary-count {
@@ -463,7 +454,7 @@ a {
   width: 1.75rem;
   height: 1.75rem;
   border-radius: 50%;
-  background: var(--blue);
+  background: #0d6efd;
   color: #fff;
   font-size: .875rem;
 }
@@ -471,7 +462,7 @@ a {
 .summary-list {
   padding: 0;
   margin: 0;
-  border: 1px solid var(--line);
+  border: 1px solid #dee2e6;
   border-radius: .375rem;
   background: #fff;
   list-style: none;
@@ -483,8 +474,8 @@ a {
   justify-content: space-between;
   gap: 1rem;
   padding: .75rem 1rem;
-  border-bottom: 1px solid var(--line);
-  color: var(--muted);
+  border-bottom: 1px solid #dee2e6;
+  color: #6c757d;
 }
 
 .summary-list li:last-child {
@@ -499,7 +490,7 @@ a {
 }
 
 .summary-list small {
-  color: var(--muted);
+  color: #6c757d;
   font-size: .875rem;
 }
 
@@ -511,7 +502,7 @@ a {
 .site-footer {
   margin-top: 3rem;
   padding: 1rem;
-  background: var(--navy);
+  background: #183044;
   color: #fff;
   text-align: center;
 }
